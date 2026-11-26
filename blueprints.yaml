@@ -1,0 +1,53 @@
+name: SaaSCity Badge
+slug: saascity-badge
+type: plugin
+version: 1.0.0
+description: Embeds a Featured on SaaSCity or Launched on SaaSCity SVG badge on Grav 1.7 and 2.0 sites via Twig helper, partial template, or Markdown token.
+icon: rocket
+author:
+  name: SaaSCity
+  email: support@saascity.io
+  url: https://saascity.io
+homepage: https://github.com/best-directories/grav-plugin-saascity-badge
+keywords: grav, plugin, saas, badge, launch, directory, saascity
+bugs: https://github.com/best-directories/grav-plugin-saascity-badge/issues
+docs: https://github.com/best-directories/grav-plugin-saascity-badge#readme
+license: MIT
+compatibility:
+  grav: ['1.7', '2.0']
+dependencies:
+  - { name: grav, version: '>=1.7.0' }
+  - { name: php, version: '>=7.4.0' }
+
+form:
+  validation: loose
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_ADMIN.PLUGIN_STATUS
+      highlight: 1
+      default: 0
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+    slug:
+      type: text
+      label: PLUGIN_SAASCITY_BADGE.SLUG_LABEL
+      help: PLUGIN_SAASCITY_BADGE.SLUG_HELP
+      placeholder: my-product
+    variant:
+      type: select
+      label: PLUGIN_SAASCITY_BADGE.VARIANT_LABEL
+      default: featured
+      options:
+        featured: Featured on SaaSCity
+        launched: Launched on SaaSCity
+    theme:
+      type: select
+      label: PLUGIN_SAASCITY_BADGE.THEME_LABEL
+      default: dark
+      options:
+        dark: Dark
+        light: Light

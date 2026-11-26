@@ -1,0 +1,6 @@
+en:
+  PLUGIN_SAASCITY_BADGE:
+    SLUG_LABEL: SaaSCity Listing Slug
+    SLUG_HELP: Your product slug on https://saascity.io (leave empty to link to https://saascity.io).
+    VARIANT_LABEL: Badge Variant
+    THEME_LABEL: Badge Theme

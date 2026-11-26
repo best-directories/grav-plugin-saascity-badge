@@ -1,0 +1,18 @@
+{
+  "name": "best-directories/grav-plugin-saascity-badge",
+  "type": "grav-plugin",
+  "description": "Embeds a Featured on SaaSCity or Launched on SaaSCity SVG badge on Grav 1.7 and 2.0 sites.",
+  "keywords": ["grav", "plugin", "saascity", "saas", "badge"],
+  "homepage": "https://saascity.io",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "SaaSCity",
+      "email": "support@saascity.io",
+      "homepage": "https://saascity.io"
+    }
+  ],
+  "require": {
+    "php": ">=7.4.0"
+  }
+}
